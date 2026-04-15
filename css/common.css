@@ -26,3 +26,127 @@ section {
   padding: 0 260px;
   box-sizing: border-box;
 }
+
+/* 컨테이너 */
+.container {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* 헤더 */
+header {
+  width: 100%;
+  height: 100px;
+  background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1));
+  backdrop-filter: blur(10px);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  box-sizing: border-box;
+  padding: 0 90px;
+  font-family: var(--font-en);
+}
+
+/* 헤더 컨 */
+.hd_con {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* 로고 */
+.logo {
+  font-size: 30px;
+  font-weight: 700;
+  cursor: pointer;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.gnb_wrap {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  gap: 100px;
+}
+
+#gnb {
+  width: fit-content;
+  height: 100%;
+}
+
+#gnb > ul {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  height: 100%;
+  gap: 60px;
+}
+
+#gnb > ul > li {
+  width: fit-content;
+  height: 100%;
+}
+
+#gnb > ul > li > .menu {
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.menu {
+  position: relative;
+  text-decoration: none;
+  color: #fff;
+}
+
+/* 메뉴 효과 */
+.menu::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 30px;
+  width: 0%;
+  height: 1px;
+  background: #fff;
+  transition: 0.3s;
+}
+
+.menu:hover::after {
+  width: 100%;
+}
+
+/* 메뉴 contact 버튼 */
+.cnt_btn {
+  width: fit-content;
+  height: fit-content;
+}
+
+.cnt_btn a {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  font-size: 18px;
+  font-weight: 300;
+  transition: 0.4s;
+  border: 1px solid #fff;
+  padding: 12px 18px;
+}
+
+.cnt_btn a:hover {
+  background-color: #0f226b;
+  color: #fff;
+}

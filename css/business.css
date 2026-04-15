@@ -1,0 +1,264 @@
+@charset "UTF-8";
+@import url(./reset.css);
+@import url(./common.css);
+
+/* 서브페이지 1 - business */
+/* 서브1 - 메인비주얼 */
+.main_vis {
+  width: 100%;
+  height: 580px;
+  position: relative;
+  background-image: url(../img/business_visual_img.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  z-index: -1;
+}
+
+.main_overlay {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.3);
+  z-index: 0;
+}
+
+.main_con {
+  width: 100%;
+  padding: 0 260px;
+  color: #fff;
+  z-index: 1;
+  padding-top: 180px;
+}
+
+.title_line {
+  width: 55px;
+  height: 6px;
+  background-color: #fff;
+}
+
+.main_title {
+  font-size: 65px;
+  font-weight: 700;
+  font-family: var(--font-en);
+  letter-spacing: -0.02em;
+  line-height: 1.6;
+}
+
+.sub_text {
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+/* 섹션1 */
+.bus_ov {
+  width: 100%;
+  min-height: 45vh;
+  padding: 100px 260px;
+}
+
+.ov_con {
+  width: 100%;
+  height: 45vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ov_txt {
+  width: 50%;
+}
+
+.ov_line {
+  width: 55px;
+  height: 6px;
+  background-color: #000;
+}
+
+.ov_txt p:nth-of-type(1) {
+  font-family: var(--font-en);
+  font-size: 45px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.8;
+}
+
+.ov_txt p:nth-of-type(2) {
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+/* 호버시 이미지 확대효과 */
+.ov_img {
+  overflow: hidden;
+}
+.ov_img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+/* 호버 시 이미지 확대 (Transform)*/
+.ov_img:hover img {
+  transform: scale(1.1);
+}
+
+/* 섹션2 */
+.bus_info {
+  padding: 100px 0;
+  min-height: auto;
+}
+
+.info_con {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.info_list {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch; /* 자식 요소들의 높이를 동일하게 맞춤 */
+}
+
+.info_item {
+  flex: 1;
+  text-align: center;
+  position: relative;
+  padding: 40px 0;
+}
+
+/* 4. 아이템 사이의 세로 구분선 */
+.info_item:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 10%;
+  width: 1px;
+  height: 80%;
+  background-color: #c8c8c8;
+}
+
+.icon_box {
+  margin-bottom: 40px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon_box img {
+  height: auto;
+}
+
+.label {
+  position: relative;
+  font-size: 16px;
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 35px;
+  display: inline-block; /* 선을 중앙에 배치하기 위함 */
+}
+
+/* 라벨 위의 선 */
+.label::before {
+  content: "";
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 25px;
+  height: 2px;
+  background-color: #333;
+}
+
+.value {
+  font-size: 42px;
+  font-weight: 800;
+  color: #000;
+  line-height: 1.2;
+}
+
+/* span 스타일 */
+.value span {
+  font-size: 20px;
+  font-weight: 600;
+  margin-left: 2px;
+}
+
+.value_sub_text {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.3;
+  word-break: keep-all; /* 단어가 잘리지 않게 줄바꿈 */
+}
+
+/* 섹션 3 */
+.bus_ceo {
+  width: 100%;
+  height: auto;
+  padding: 150px 260px;
+}
+
+.ceo_con {
+  width: 100%;
+  height: auto;
+}
+
+.ceo_title_area .title_line {
+  width: 55px;
+  height: 6px;
+  background-color: #000;
+}
+
+.title_text {
+  font-family: var(--font-en);
+  font-size: 45px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.8;
+  margin-bottom: 100px;
+  position: relative;
+}
+
+/* ceo 타이틀 밑에 선*/
+.title_text::after {
+  content: " ";
+  width: 75%;
+  height: 1px;
+  display: block;
+  background-color: #333;
+  position: absolute;
+  top: 39px;
+  left: 400px;
+}
+.content_wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ceo_txt p {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 2;
+  color: #333;
+  letter-spacing: -0.36px;
+}
+.message_body p {
+  margin-bottom: 40px;
+}
+
+.ceo_sign {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 2;
+  letter-spacing: -0.36px;
+  text-align: right;
+}

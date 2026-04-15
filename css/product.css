@@ -1,0 +1,204 @@
+@charset "UTF-8";
+@import url(./reset.css);
+@import url(./common.css);
+
+/* 서브페이지 2 - product */
+/* 서브2 - 메인비주얼 */
+
+.main_vis {
+  width: 100%;
+  height: 580px;
+  position: relative;
+  background-image: url(../img/product_visual_img.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  z-index: -1;
+}
+
+.main_overlay {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.3);
+  z-index: 0;
+}
+
+.main_con {
+  width: 100%;
+  padding: 0 260px;
+  color: #fff;
+  z-index: 1;
+  padding-top: 180px;
+}
+
+.title_line {
+  width: 55px;
+  height: 6px;
+  background-color: #fff;
+}
+
+.main_title {
+  font-size: 65px;
+  font-weight: 700;
+  font-family: var(--font-en);
+  letter-spacing: -0.02em;
+  line-height: 1.6;
+}
+
+.sub_text {
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+/* 섹션1 */
+.pro_ov {
+  width: 100%;
+  min-height: 50vh;
+}
+
+.ov_con {
+  width: 100%;
+  height: 45vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ov_txt {
+  width: 50%;
+}
+
+.ov_line {
+  width: 55px;
+  height: 6px;
+  background-color: #000;
+}
+
+.ov_txt p:nth-of-type(1) {
+  font-family: var(--font-en);
+  font-size: 45px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.8;
+}
+
+.ov_txt p:nth-of-type(2) {
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+/* 호버시 이미지 확대효과*/
+.ov_img {
+  overflow: hidden;
+}
+.ov_img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+  /* border-radius: 8px;*/
+}
+
+/* 호버 시 이미지 확대 (Transform)*/
+.ov_img:hover img {
+  transform: scale(1.1);
+}
+
+/* 섹션2 */
+.pro_intro {
+  padding: 100px 0;
+  min-height: auto;
+  width: 100%;
+}
+
+/* our product 제목 박스*/
+.intro_txt_con {
+  background-color: #0f226b;
+  width: 100%;
+  height: 20vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.intro_title {
+  padding: 0 260px;
+}
+.intro_title .intro_line {
+  width: 55px;
+  height: 6px;
+  background-color: #fff;
+}
+
+.intro_title p {
+  font-family: var(--font-en);
+  font-size: 45px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.8;
+  position: relative;
+  color: #fff;
+}
+
+/* our product 제품3개 박스*/
+.intro_con {
+  width: 100%;
+  height: auto;
+}
+.intro_wrap {
+  width: 100%;
+  height: auto;
+  padding: 100px 260px;
+  box-sizing: border-box;
+}
+
+.intro_box {
+  width: 100%;
+  margin-bottom: 250px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.txt_box p:nth-child(1) {
+  font-size: 40px;
+  font-weight: 600;
+  font-family: var(--font-en);
+  letter-spacing: -0.02em;
+  line-height: 1.6;
+}
+
+.txt_box p:nth-child(2) {
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.txt_box p:nth-child(3) {
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+/* 호버시 이미지 확대효과 */
+.img_box {
+  overflow: hidden;
+}
+.img_box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+/* 호버 시 이미지 확대 (Transform)*/
+.img_box:hover img {
+  transform: scale(1.1);
+}
