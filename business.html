@@ -6,6 +6,9 @@
     <title>BUSINESS</title>
     <!-- css -->
     <link rel="stylesheet" href="./css/business.css" />
+    <!--js-->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
   </head>
   <body>
     <!-- 컨테이너 -->
@@ -53,120 +56,240 @@
           <div class="main_overlay"></div>
           <div class="main_con">
             <div class="title_line"></div>
-
             <div class="main_title">BUSINESS</div>
-
             <div class="sub_text">
               CORENEX는 반도체와 AI 기술을 기반으로<br />
               데이터 중심 산업의 혁신을 이끌고 있습니다.
             </div>
           </div>
         </div>
-        <!--섹션 1-->
-        <section class="bus_ov">
-          <div class="ov_con">
-            <div class="ov_txt">
-              <div class="ov_line"></div>
-              <p>BUSINESS OVERVIEW</p>
-              <p>
-                CORENEX는 반도체 설계와 AI 기반 데이터 처리 기술을 결합하여<br />
-                고성능 컴퓨팅 환경을 구축하는 첨단 기술 기업입니다.<br />
-                다양한 산업에서 데이터 처리 효율을 극대화하는 기술 솔루션을
-                제공합니다.
-              </p>
-            </div>
-            <div class="ov_img">
-              <img src="./img/business_overview_img.png" alt="사업개요" />
-            </div>
-          </div>
-        </section>
-        <!--섹션 2-->
-        <section class="bus_info">
-          <div class="info_con">
-            <!-- info 4개 -->
-            <div class="info_list">
-              <!-- info 1 -->
-              <div class="info_item">
-                <div class="icon_box">
-                  <img src="./img/Building.svg" alt="설립일 아이콘" />
-                </div>
-                <div class="label">설립일</div>
-                <div class="value">2001<span>년</span></div>
+        <!-- 섹션 1-->
+        <div class="subpage">
+          <section id="sec1">
+            <article class="sub_inner">
+              <div class="sub_tit" data-aos="fade-in">
+                <h2 class="bus_sec1_txt">Company History</h2>
               </div>
-              <!-- info 2 -->
-              <div class="info_item">
-                <div class="icon_box">
-                  <img src="./img/Certificate.svg" alt="특허 / 기술 아이콘" />
-                </div>
-                <div class="label">특허 / 기술</div>
-                <div class="value">2500<span>+</span></div>
-              </div>
-              <!-- info 3 -->
-              <div class="info_item">
-                <div class="icon_box">
-                  <img src="./img/Medal.svg" alt="경쟁력 아이콘" />
-                </div>
-                <div class="label">기술 / 경쟁력</div>
-                <div class="value">10<span>위</span></div>
-              </div>
-              <!-- info 4 -->
-              <div class="info_item">
-                <div class="icon_box">
-                  <img src="./img/Idea Sharing.svg" alt="업종 아이콘" />
-                </div>
-                <div class="label">업종</div>
-                <div class="value_sub_text">AI 반도체<br />기술 기업</div>
-              </div>
-            </div>
-          </div>
-        </section>
-        <!--섹션 3-->
-        <section class="bus_ceo">
-          <div class="ceo_con">
-            <div class="ceo_title_area">
-              <div class="title_line"></div>
-              <div class="title_text">CEO MESSAGE</div>
-            </div>
-            <div class="content_wrap">
-              <div class="ced_img">
-                <img src="./img/ceo_img.png" alt="ceo의 이미지" />
-              </div>
-              <div class="ceo_txt">
-                <div class="message_body">
-                  <p>
-                    설립 초기부터 반도체 설계와 데이터 처리 기술에 대한 깊은
-                    이해를 바탕으로,<br />다양한 산업 환경에서 요구되는 고성능
-                    컴퓨팅 기술을 연구해온 CORENEX는<br />기술의 본질이 단순한
-                    성능을 넘어 데이터의 효율적인 처리와 활용에 있음을 일찍이
-                    인식해왔습니다.
-                  </p>
-                  <p>
-                    AI 기술의 발전과 데이터 중심 산업의 확장은<br />기존 컴퓨팅
-                    구조를 넘어서는 새로운 패러다임을 요구하고 있습니다.<br />이러한
-                    변화 속에서 CORENEX는 보다 빠르고 안정적인 데이터 처리
-                    환경을 구현하며<br />차세대 기술 생태계를 만들어가고
-                    있습니다.
-                  </p>
-                  <p>
-                    우리는 “기술로 미래를 설계하고, 데이터로 가치를 만든다”는
-                    철학 아래,<br />단순한 기술 공급자를 넘어 고객의 성장을 함께
-                    만들어가는 기술 파트너가 되고자 합니다
-                  </p>
-                  <p>
-                    앞으로도 CORENEX는 지속적인 연구개발과 혁신을 통해<br />글로벌
-                    반도체 및 AI 기술 시장에서 경쟁력을 강화하고<br />미래
-                    산업의 핵심 기술을 이끄는 기업으로 성장해 나가겠습니다.
-                  </p>
-                  <p>감사합니다.</p>
-                </div>
-                <div class="ceo_sign">대표이사 <strong>김지훈</strong></div>
-              </div>
-            </div>
-          </div>
-        </section>
+              <ul class="his_list_wr">
+                <li class="his_list" data-aos="fade-up">
+                  <div class="year">
+                    <h2>2025년</h2>
+                    <div class="dot_wr">
+                      <span class="line"></span>
+                      <span class="dot"></span>
+                    </div>
+                  </div>
+                  <div class="cont">
+                    <ul>
+                      <li>
+                        <h3 class="fs_20">2025년 08월 13일</h3>
+                        <p class="fs_18">차세대 AI 반도체 아키텍처 개발 완료</p>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+                <li class="his_list" data-aos="fade-up">
+                  <div class="year">
+                    <h2>2024년</h2>
+                    <div class="dot_wr">
+                      <span class="line"></span>
+                      <span class="dot"></span>
+                    </div>
+                  </div>
+                  <div class="cont">
+                    <ul>
+                      <li>
+                        <h3 class="fs_20">2024년 10월 16일</h3>
+                        <p class="fs_18">
+                          대규모 클라우드 환경 최적화 솔루션 개발
+                        </p>
+                      </li>
+                      <li>
+                        <h3 class="fs_20">2024년 5월~ 6월</h3>
+                        <p class="fs_18">
+                          AI 기반 데이터 처리 엔진 2.0 출시<br class="space" />
+                          누적 데이터 처리 성능 300% 향상 달성
+                        </p>
+                      </li>
+                      <li>
+                        <h3 class="fs_20">2024년 02월 12일</h3>
+                        <p class="fs_18">고효율 저전력 칩 설계 기술 확보</p>
+                      </li>
+                      <li>
+                        <h3 class="fs_20">2024년 01월 05일</h3>
+                        <p class="fs_18">
+                          AI 데이터 처리 알고리즘 고도화 연구 착수
+                        </p>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+                <li class="his_list" data-aos="fade-up">
+                  <div class="year">
+                    <h2>2023년</h2>
+                    <div class="dot_wr">
+                      <span class="line"></span>
+                      <span class="dot"></span>
+                    </div>
+                  </div>
+                  <div class="cont">
+                    <ul>
+                      <li>
+                        <h3 class="fs_20">2023년 04월 21일</h3>
+                        <p class="fs_18">반도체 설계 자동화 시스템 구축</p>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+                <li class="his_list" data-aos="fade-up">
+                  <div class="year">
+                    <h2>2022년</h2>
+                    <div class="dot_wr">
+                      <span class="line"></span>
+                      <span class="dot"></span>
+                    </div>
+                  </div>
+                  <div class="cont">
+                    <ul>
+                      <li>
+                        <h3 class="fs_20">2022년 01월 13일</h3>
+                        <p class="fs_18">자체 컴퓨팅 아키텍처 개발 시작</p>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+                <li class="his_list" data-aos="fade-up">
+                  <div class="year">
+                    <h2>2021년</h2>
+                    <div class="dot_wr">
+                      <span class="line"></span>
+                      <span class="dot"></span>
+                    </div>
+                  </div>
+                  <div class="cont">
+                    <ul>
+                      <li>
+                        <h3 class="fs_20">2021년 06월 15일</h3>
+                        <p class="fs_18">CORENEX 법인 설립</p>
+                      </li>
+                      <li>
+                        <h3 class="fs_20">2021년 07월 05일</h3>
+                        <p class="fs_18">
+                          반도체 설계 및 데이터 처리 기술 개발 착수
+                        </p>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+                <li class="his_list" data-aos="fade-up">
+                  <div class="year">
+                    <h2>2019년</h2>
+                    <div class="dot_wr">
+                      <span class="line"></span>
+                      <span class="dot"></span>
+                    </div>
+                  </div>
+                  <div class="cont">
+                    <ul>
+                      <li>
+                        <h3 class="fs_20">2019년 04월 21일</h3>
+                        <p class="fs_18">
+                          핵심 연구 인력 구성 및 기술 기반 확보 초기 프로토타입
+                          설계 진행
+                        </p>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+                <li class="his_list" data-aos="fade-up">
+                  <div class="year">
+                    <h2>2018년</h2>
+                    <div class="dot_wr">
+                      <span class="line"></span>
+                      <span class="dot"></span>
+                    </div>
+                  </div>
+                  <div class="cont">
+                    <ul>
+                      <li>
+                        <h3 class="fs_20">2018년 04월 07일</h3>
+                        <p class="fs_18">
+                          CORENEX 프로젝트 기획 및 기술 연구 시작
+                        </p>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+              </ul>
+            </article>
+          </section>
+        </div>
       </main>
       <!-- 푸터 -->
-      <footer></footer>
+      <footer>
+        <div class="footer_inner">
+          <!-- 상단 타이틀 -->
+          <div class="footer_top">
+            <h2>Company Information</h2>
+          </div>
+
+          <div class="footer_content">
+            <!-- 왼쪽 정보 -->
+            <div class="footer_left">
+              <p>코어넥스(CORENEX) | 대표이사 : 김지훈 (Jihoon Kim)</p>
+              <p>주소 : 서울특별시 강남구 테헤란로 123, CORENEX 빌딩</p>
+              <p>
+                대표전화 : +82-2-1234-5678 | 이메일 : contact@corenex.com |
+                사업자등록번호 : 123-45-67890
+              </p>
+
+              <p class="copy">COPYRIGHT 2026. CORENEX All rights reserved.</p>
+            </div>
+
+            <!-- 오른쪽 메뉴 -->
+            <div class="footer_right">
+              <div class="footer_menu">
+                <p class="menu_title">COMPANY</p>
+                <ul>
+                  <li><a href="#">About Us</a></li>
+                  <li><a href="#">CEO Message</a></li>
+                  <li><a href="#">History</a></li>
+                </ul>
+              </div>
+
+              <div class="footer_menu">
+                <p class="menu_title">PRODUCTS</p>
+                <ul>
+                  <li><a href="#">AI Processor</a></li>
+                  <li><a href="#">System Semiconductor</a></li>
+                  <li><a href="#">SoC Solutions</a></li>
+                </ul>
+              </div>
+
+              <div class="footer_menu">
+                <p class="menu_title">BUSINESS</p>
+                <ul>
+                  <li><a href="#">Semiconductor Design</a></li>
+                  <li><a href="#">AI Computing</a></li>
+                  <li><a href="#">Data Infrastructure</a></li>
+                </ul>
+              </div>
+
+              <div class="footer_menu">
+                <p class="menu_title">CONTACT</p>
+                <ul>
+                  <li><a href="#">문의하기</a></li>
+                  <li><a href="#">제휴문의</a></li>
+                  <li><a href="#">오시는 길</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
     </div>
   </body>
+  <script>
+    AOS.init();
+  </script>
 </html>

@@ -6,6 +6,9 @@
     <title>PRODUCT</title>
     <!-- css -->
     <link rel="stylesheet" href="./css/product.css" />
+    <!--js-->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
   </head>
   <body>
     <div class="container">
@@ -52,94 +55,312 @@
           <div class="main_overlay"></div>
           <div class="main_con">
             <div class="title_line"></div>
-
             <div class="main_title">PRODUCTS</div>
-
             <div class="sub_text">
               첨단 반도체 기술로 완성된<br />
               CORENEX의 핵심 제품을 만나보세요.
             </div>
           </div>
         </div>
-        <!-- 섹션 1 -->
-        <section class="pro_ov">
-          <div class="ov_con">
-            <div class="ov_txt">
-              <div class="ov_line"></div>
-              <p>PRODUCT OVERVIEW</p>
-              <p>
-                CORENEX는 반도체 설계와 AI 기술을 기반으로<br />고성능 데이터
-                처리를 위한 다양한 제품을 제공합니다. 각 제품은 AI, 데이터,
-                시스템 환경에 최적화되어 산업 전반에 활용됩니다.
-              </p>
-            </div>
-            <div class="ov_img">
-              <img src="./img/product_overview_img.png" alt="제품 소개" />
-            </div>
-          </div>
-        </section>
-        <!-- 섹션 2-->
-        <section class="pro_intro">
-          <div class="intro_txt_con">
-            <div class="intro_title">
-              <div class="intro_line"></div>
-              <p>OUR PRODUCTS</p>
-            </div>
-          </div>
-          <div class="intro_con">
-            <!-- 제품소개 박스 3개-->
-            <div class="intro_wrap">
-              <!--박스 1-->
-              <div class="intro_box">
-                <div class="txt_box">
-                  <p>Core AI Processor</p>
-                  <p>AI 연산에 최적화된 고성능 프로세서</p>
-                  <p>
-                    딥러닝 및 대규모 데이터 처리를 위한 병렬 연산 구조를<br />
-                    기반으로 빠르고 효율적인 AI 연산 환경을 제공합니다.<br />
-                    고성능과 에너지 효율을 동시에 고려한 차세대 프로세서입니다.
+
+        <div class="subpage">
+          <section class="sec1">
+            <article class="sub_inner">
+              <div class="c_tit" data-aos="fade-up">
+                <h2 class="fs_65">AI Processor Platform</h2>
+              </div>
+
+              <div class="cont">
+                <div class="gray_box" data-aos="fade-up">
+                  <h3 class="fs_25">
+                    AI 연산 최적화를 위한 차세대 프로세서 및 고속 데이터 처리
+                    시스템
+                  </h3>
+                  <p class="fs_18">
+                    CORENEX는 AI 기반 데이터 연산 환경에 최적화된 프로세서
+                    플랫폼을 개발합니다. 대규모 데이터 처리와 병렬 연산 구조를
+                    기반으로 높은 처리 성능과 안정성을 제공합니다.<br />
+                    또한 다양한 산업 환경에 적용 가능한 확장형 아키텍처를 통해
+                    효율적인 시스템 구축이 가능합니다.
                   </p>
                 </div>
-                <div class="img_box">
-                  <img src="./img/product_overview_img.png" alt="수정해야함" />
+
+                <div class="pd_box_wrap" data-aos="fade-up">
+                  <h3 class="left_line fs_35">CNP Series AI Processor</h3>
+                  <div class="flex">
+                    <div class="img_box">
+                      <img src="./img/product1_img 1.png" alt="" />
+                    </div>
+                    <div class="txt">
+                      <h4 class="fs_22">
+                        대규모 데이터 연산에 최적화된 고성능 AI 프로세서
+                      </h4>
+                      <p class="fs_18">
+                        CNP Series는 AI 및 머신러닝 연산을 위한 고성능
+                        프로세서로, 병렬 연산 구조를 기반으로 빠르고 안정적인
+                        데이터 처리를 지원합니다.<br />
+                        전력 효율을 고려한 설계로 데이터센터 및 클라우드
+                        환경에서도 최적의 성능을 발휘하며, 다양한 AI 워크로드에
+                        유연하게 대응할 수 있습니다.
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="spec_box gray_box" data-aos="fade-up">
+                    <h4 class="tag fs_22">Spec</h4>
+                    <ul class="dot_list fs_18">
+                      <li>
+                        <b>Processing</b>
+                        <div class="arrow"></div>
+                        <p>AI / Machine Learning 최적화 병렬 연산 구조</p>
+                      </li>
+                      <li>
+                        <b>Performance</b>
+                        <div class="arrow"></div>
+                        <p>고속 데이터 처리 및 저지연 응답</p>
+                      </li>
+                      <li>
+                        <b>Efficiency</b>
+                        <div class="arrow"></div>
+                        <p>저전력 설계 기반 에너지 효율 최적화</p>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="pd_box_wrap" data-aos="fade-up">
+                  <h3 class="left_line fs_35">CNS Series Data Processor</h3>
+                  <div class="flex">
+                    <div class="img_box">
+                      <img src="./img/product2_img.png" alt="" />
+                    </div>
+                    <div class="txt">
+                      <h4 class="fs_22">
+                        대용량 데이터 처리를 위한 고속 데이터 프로세싱 솔루션
+                      </h4>
+                      <p class="fs_18">
+                        CNS Series는 데이터 분석 및 처리 환경에 최적화된
+                        프로세서로, 실시간 데이터 처리와 안정적인 시스템 운영을
+                        지원합니다.<br />
+                        대규모 데이터 환경에서도 높은 처리 효율을 유지하며, AI
+                        및 클라우드 기반 시스템과의 호환성이 뛰어납니다.
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="spec_box gray_box" data-aos="fade-up">
+                    <h4 class="tag fs_22">Spec</h4>
+                    <ul class="dot_list fs_18">
+                      <li>
+                        <b>Data Handling</b>
+                        <div class="arrow"></div>
+                        <p>대용량 데이터 실시간 처리 지원</p>
+                      </li>
+                      <li>
+                        <b>Compatibility</b>
+                        <div class="arrow"></div>
+                        <p>AI / Cloud 환경 최적화</p>
+                      </li>
+                      <li>
+                        <b>Stability</b>
+                        <div class="arrow"></div>
+                        <p>고신뢰성 시스템 운영</p>
+                      </li>
+                    </ul>
+                  </div>
                 </div>
               </div>
-              <!--박스 2-->
-              <div class="intro_box">
-                <div class="img_box">
-                  <img src="./img/product_overview_img.png" alt="수정해야함" />
+            </article>
+          </section>
+
+          <section class="sec2">
+            <article class="sub_inner">
+              <div class="c_tit" data-aos="fade-up">
+                <h2 class="fs_65">System Semiconductor Solutions</h2>
+              </div>
+
+              <div class="cont">
+                <div class="pd_box_wrap" data-aos="fade-up">
+                  <h3 class="left_line fs_35">CSS Series System Chip</h3>
+                  <div class="flex">
+                    <div class="img_box">
+                      <img src="./img/product3_img.png" alt="" />
+                    </div>
+                    <div class="txt">
+                      <h4 class="fs_22">
+                        AI 및 데이터 환경에 최적화된 시스템 반도체 솔루션
+                      </h4>
+                      <p class="fs_18">
+                        CSS Series는 다양한 산업 환경에서 활용 가능한 시스템
+                        반도체로, 고성능 연산과 안정적인 데이터 처리를 동시에
+                        제공합니다.<br />
+                        확장성과 유연성을 고려한 설계를 통해 다양한 디바이스 및
+                        플랫폼에 적용 가능합니다.
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="spec_box gray_box" data-aos="fade-up">
+                    <h4 class="tag fs_22">Spec</h4>
+                    <ul class="bor_list">
+                      <li>
+                        <ul class="dot_list fs_18">
+                          <li>
+                            <b>Architecture</b>
+                            <div class="arrow"></div>
+                            <p>모듈형 설계 기반 확장형 구조</p>
+                          </li>
+                          <li>
+                            <b>Integration</b>
+                            <div class="arrow"></div>
+                            <p>다양한 시스템 환경과 높은 호환성</p>
+                          </li>
+                        </ul>
+                      </li>
+                      <li>
+                        <ul class="dot_list fs_18">
+                          <li>
+                            <b>Performance</b>
+                            <div class="arrow"></div>
+                            <p>고속 데이터 처리 및 안정성 확보</p>
+                          </li>
+                          <li>
+                            <b>Application</b>
+                            <div class="arrow"></div>
+                            <p>AI / IoT / 데이터센터 등 다양한 산업 적용</p>
+                          </li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </div>
                 </div>
-                <div class="txt_box">
-                  <p>Core AI Processor</p>
-                  <p>AI 연산에 최적화된 고성능 프로세서</p>
-                  <p>
-                    딥러닝 및 대규모 데이터 처리를 위한 병렬 연산 구조를<br />
-                    기반으로 빠르고 효율적인 AI 연산 환경을 제공합니다.<br />
-                    고성능과 에너지 효율을 동시에 고려한 차세대 프로세서입니다.
-                  </p>
+
+                <div class="pd_box_wrap" data-aos="fade-up">
+                  <h3 class="left_line fs_35">
+                    CDI Series Data Infrastructure Module
+                  </h3>
+                  <div class="flex">
+                    <div class="img_box">
+                      <img src="./img/product4_img.png" alt="" />
+                    </div>
+                    <div class="txt">
+                      <h4 class="fs_22">
+                        데이터 인프라 환경을 위한 고효율 처리 모듈
+                      </h4>
+                      <p class="fs_18">
+                        CDI Series는 데이터센터 및 클라우드 환경을 위한 인프라
+                        모듈로, 안정적인 데이터 흐름과 효율적인 처리 구조를
+                        제공합니다.<br />
+                        확장 가능한 구조를 통해 다양한 시스템 환경에 유연하게
+                        적용할 수 있습니다.
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="spec_box gray_box" data-aos="fade-up">
+                    <h4 class="tag fs_22">Spec</h4>
+                    <ul class="bor_list">
+                      <li>
+                        <ul class="dot_list fs_18">
+                          <li>
+                            <b>Data Flow</b>
+                            <div class="arrow"></div>
+                            <p>고속 데이터 전송 및 처리 구조</p>
+                          </li>
+                          <li>
+                            <b>Scalability</b>
+                            <div class="arrow"></div>
+                            <p>확장 가능한 모듈형 설계</p>
+                          </li>
+                        </ul>
+                      </li>
+                      <li>
+                        <ul class="dot_list fs_18">
+                          <li>
+                            <b>Efficiency</b>
+                            <div class="arrow"></div>
+                            <p>전력 효율 최적화</p>
+                          </li>
+                          <li>
+                            <b>Reliability</b>
+                            <div class="arrow"></div>
+                            <p>안정적인 데이터 처리 환경 제공</p>
+                          </li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </div>
                 </div>
               </div>
-              <!--박스 3-->
-              <div class="intro_box">
-                <div class="txt_box">
-                  <p>Core AI Processor</p>
-                  <p>AI 연산에 최적화된 고성능 프로세서</p>
-                  <p>
-                    딥러닝 및 대규모 데이터 처리를 위한 병렬 연산 구조를<br />
-                    기반으로 빠르고 효율적인 AI 연산 환경을 제공합니다.<br />
-                    고성능과 에너지 효율을 동시에 고려한 차세대 프로세서입니다.
-                  </p>
-                </div>
-                <div class="img_box">
-                  <img src="./img/product_overview_img.png" alt="수정해야함" />
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+            </article>
+          </section>
+        </div>
       </main>
       <!-- 푸터 -->
-      <footer></footer>
+      <footer>
+        <div class="footer_inner">
+          <!-- 상단 타이틀 -->
+          <div class="footer_top">
+            <h2>Company Information</h2>
+          </div>
+
+          <div class="footer_content">
+            <!-- 왼쪽 정보 -->
+            <div class="footer_left">
+              <p>코어넥스(CORENEX) | 대표이사 : 김지훈 (Jihoon Kim)</p>
+              <p>주소 : 서울특별시 강남구 테헤란로 123, CORENEX 빌딩</p>
+              <p>
+                대표전화 : +82-2-1234-5678 | 이메일 : contact@corenex.com |
+                사업자등록번호 : 123-45-67890
+              </p>
+
+              <p class="copy">COPYRIGHT 2026. CORENEX All rights reserved.</p>
+            </div>
+
+            <!-- 오른쪽 메뉴 -->
+            <div class="footer_right">
+              <div class="footer_menu">
+                <p class="menu_title">COMPANY</p>
+                <ul>
+                  <li><a href="#">About Us</a></li>
+                  <li><a href="#">CEO Message</a></li>
+                  <li><a href="#">History</a></li>
+                </ul>
+              </div>
+
+              <div class="footer_menu">
+                <p class="menu_title">PRODUCTS</p>
+                <ul>
+                  <li><a href="#">AI Processor</a></li>
+                  <li><a href="#">System Semiconductor</a></li>
+                  <li><a href="#">SoC Solutions</a></li>
+                </ul>
+              </div>
+
+              <div class="footer_menu">
+                <p class="menu_title">BUSINESS</p>
+                <ul>
+                  <li><a href="#">Semiconductor Design</a></li>
+                  <li><a href="#">AI Computing</a></li>
+                  <li><a href="#">Data Infrastructure</a></li>
+                </ul>
+              </div>
+
+              <div class="footer_menu">
+                <p class="menu_title">CONTACT</p>
+                <ul>
+                  <li><a href="#">문의하기</a></li>
+                  <li><a href="#">제휴문의</a></li>
+                  <li><a href="#">오시는 길</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
     </div>
   </body>
+  <script>
+    AOS.init();
+  </script>
 </html>
